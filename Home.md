@@ -10,4 +10,4 @@ Create the folder `../nugets` relatively to your checkout location if it does no
 
 # Testing the runner
 If you want to test the runner install the target version of ReSharper first. Then start Visual Studio and open the ReSharper options dialog:
-![ReSharper Options](./ReSharper-Options-PackageSource.png)
+![ReSharper Options](ReSharper-Options-PackageSource.png)
