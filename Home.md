@@ -5,7 +5,7 @@ In order to build the mspec ReSharper runner you need following tools:
 * RubyGems https://rubygems.org/
 * Bundler http://bundler.io/ 
 
-Before calling 'build.cmd', make sure you issued the command 'bundle install' in order to install all needed gems.
+Before calling one of the build scripts `build.cmd`, `build-release.cmd` or `build-debug.cmd` make sure you issued the command `bundle install` in order to install all needed gems.
 
 # Creating package
 Create the folder `../nugets` relatively to your checkout location if it does not exist. Then run the command `build-release.cmd createpackage` or `build-debug.cmd createpackage` in order to create the NuGet package for the runner.
